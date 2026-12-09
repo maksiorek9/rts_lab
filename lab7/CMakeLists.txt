@@ -1,0 +1,11 @@
+add_executable(udp_server udp_server.cpp)
+add_executable(udp_client udp_client.cpp)
+add_executable(tcp_server tcp_server.cpp)
+add_executable(tcp_client tcp_client.cpp)
+
+foreach(target udp_server udp_client tcp_server tcp_client)
+    target_link_libraries(${target} PRIVATE Threads::Threads)
+    if(WIN32)
+        target_link_libraries(${target} PRIVATE ws2_32)
+    endif()
+endforeach()
