@@ -2,7 +2,7 @@
 
 Студент: Ишков Вадим
 
-ОС: Windows 11\
+ОС: Windows 11\10
 IDE: Visual Studio 2022\
 Язык: C++20\
 Система сборки: CMake
